@@ -1,0 +1,1399 @@
+{
+  "data_types": [
+    {
+      "code": "pii_name",
+      "name": "Full Name",
+      "category": "PII",
+      "sensitivity_level": 2,
+      "description": "An individual's full legal name or commonly used name."
+    },
+    {
+      "code": "pii_ssn",
+      "name": "Social Security Number",
+      "category": "PII",
+      "sensitivity_level": 5,
+      "description": "A U.S. Social Security Number used for tax and identification purposes."
+    },
+    {
+      "code": "pii_email",
+      "name": "Email Address",
+      "category": "PII",
+      "sensitivity_level": 2,
+      "description": "An individual's personal or work email address."
+    },
+    {
+      "code": "pii_dob",
+      "name": "Date of Birth",
+      "category": "PII",
+      "sensitivity_level": 3,
+      "description": "An individual's date of birth."
+    },
+    {
+      "code": "pii_address",
+      "name": "Physical Address",
+      "category": "PII",
+      "sensitivity_level": 2,
+      "description": "An individual's home or mailing address."
+    },
+    {
+      "code": "pii_phone",
+      "name": "Phone Number",
+      "category": "PII",
+      "sensitivity_level": 2,
+      "description": "An individual's personal or work phone number."
+    },
+    {
+      "code": "pii_drivers_license",
+      "name": "Driver's License Number",
+      "category": "PII",
+      "sensitivity_level": 4,
+      "description": "A state-issued driver's license or identification card number."
+    },
+    {
+      "code": "pii_passport",
+      "name": "Passport Number",
+      "category": "PII",
+      "sensitivity_level": 4,
+      "description": "A government-issued passport number."
+    },
+    {
+      "code": "phi",
+      "name": "Protected Health Information",
+      "category": "PHI",
+      "sensitivity_level": 5,
+      "description": "Health information linked to an individual, including medical records, diagnoses, and treatment history."
+    },
+    {
+      "code": "financial_cc",
+      "name": "Credit Card Number",
+      "category": "Financial",
+      "sensitivity_level": 5,
+      "description": "A credit or debit card number, including primary account number (PAN)."
+    },
+    {
+      "code": "financial_bank",
+      "name": "Bank Account Number",
+      "category": "Financial",
+      "sensitivity_level": 5,
+      "description": "A bank account number, routing number, or other financial account identifier."
+    },
+    {
+      "code": "credentials",
+      "name": "Login Credentials",
+      "category": "Credentials",
+      "sensitivity_level": 5,
+      "description": "Usernames, passwords, security questions and answers, or authentication tokens."
+    },
+    {
+      "code": "biometric",
+      "name": "Biometric Data",
+      "category": "Biometric",
+      "sensitivity_level": 5,
+      "description": "Fingerprints, retinal scans, facial geometry, voiceprints, or other biometric identifiers."
+    }
+  ],
+  "jurisdictions": [
+    {
+      "code": "US-CA",
+      "name": "California",
+      "country": "US",
+      "subdivision": "CA",
+      "statute_name": "California Data Breach Notification Law",
+      "statute_citation": "Cal. Civ. Code \u00a7 1798.82",
+      "notification_deadline_hours": null,
+      "notification_deadline_days": 15,
+      "deadline_trigger": "discovery",
+      "authority_name": "California Attorney General",
+      "authority_url": "https://example-ca-ag.gov/privacy",
+      "authority_email": "breach@example-ca-ag.gov",
+      "authority_address": "300 S. Spring St., Los Angeles, CA 90013",
+      "individual_notice_required": true,
+      "authority_notice_required": true,
+      "content_requirements": {
+        "required_elements": [
+          "description_of_breach",
+          "types_of_data_compromised",
+          "date_of_breach",
+          "contact_info_for_organization",
+          "contact_info_for_credit_agencies",
+          "remedial_actions_available"
+        ]
+      },
+      "special_provisions": "Authority notification required only when 500 or more California residents are affected. Substitute notice permitted when cost exceeds $250,000 or affected class exceeds 500,000.",
+      "is_active": true
+    },
+    {
+      "code": "US-NY",
+      "name": "New York",
+      "country": "US",
+      "subdivision": "NY",
+      "statute_name": "New York Information Security Breach and Notification Act",
+      "statute_citation": "N.Y. Gen. Bus. Law \u00a7 899-aa",
+      "notification_deadline_hours": null,
+      "notification_deadline_days": 30,
+      "deadline_trigger": "discovery",
+      "authority_name": "New York Attorney General",
+      "authority_url": "https://example-ny-ag.gov/privacy",
+      "authority_email": "breach@example-ny-ag.gov",
+      "authority_address": "28 Liberty St., New York, NY 10005",
+      "individual_notice_required": true,
+      "authority_notice_required": true,
+      "content_requirements": {
+        "required_elements": [
+          "description_of_breach",
+          "types_of_data_compromised",
+          "contact_info_for_organization",
+          "contact_info_for_credit_agencies",
+          "toll_free_numbers_for_agencies"
+        ],
+        "additional_agencies": [
+          "NY Division of Consumer Protection",
+          "NY State Police"
+        ]
+      },
+      "special_provisions": "Must also notify NY Division of Consumer Protection and NY State Police. No minimum threshold for number of affected residents.",
+      "is_active": true
+    },
+    {
+      "code": "US-TX",
+      "name": "Texas",
+      "country": "US",
+      "subdivision": "TX",
+      "statute_name": "Texas Identity Theft Enforcement and Protection Act",
+      "statute_citation": "Tex. Bus. & Com. Code \u00a7 521.053",
+      "notification_deadline_hours": null,
+      "notification_deadline_days": 60,
+      "deadline_trigger": "discovery",
+      "authority_name": "Texas Attorney General",
+      "authority_url": "https://example-tx-ag.gov/privacy",
+      "authority_email": "breach@example-tx-ag.gov",
+      "authority_address": "300 W. 15th St., Austin, TX 78701",
+      "individual_notice_required": true,
+      "authority_notice_required": true,
+      "content_requirements": {
+        "required_elements": [
+          "description_of_breach",
+          "types_of_data_compromised",
+          "date_of_breach",
+          "contact_info_for_organization",
+          "remedial_actions_available",
+          "credit_reporting_agency_info"
+        ]
+      },
+      "special_provisions": "Authority notification required only when 250 or more Texas residents are affected. Notification deadline is 60 days from discovery.",
+      "is_active": true
+    },
+    {
+      "code": "EU-GDPR",
+      "name": "European Union (GDPR)",
+      "country": "EU",
+      "subdivision": null,
+      "statute_name": "General Data Protection Regulation",
+      "statute_citation": "GDPR Articles 33-34",
+      "notification_deadline_hours": 72,
+      "notification_deadline_days": null,
+      "deadline_trigger": "discovery",
+      "authority_name": "Lead Supervisory Authority",
+      "authority_url": "https://example-edpb.europa.eu",
+      "authority_email": "breach@example-edpb.europa.eu",
+      "authority_address": null,
+      "individual_notice_required": true,
+      "authority_notice_required": true,
+      "content_requirements": {
+        "required_elements": [
+          "nature_of_breach",
+          "categories_and_approximate_number_of_data_subjects",
+          "categories_and_approximate_number_of_records",
+          "dpo_contact_details",
+          "likely_consequences_of_breach",
+          "measures_taken_or_proposed"
+        ]
+      },
+      "special_provisions": "Authority notification within 72 hours of becoming aware. Individual notification required without undue delay only when breach is likely to result in high risk to rights and freedoms. Controller must document all breaches regardless of notification obligation.",
+      "is_active": true
+    },
+    {
+      "code": "UK",
+      "name": "United Kingdom",
+      "country": "GB",
+      "subdivision": null,
+      "statute_name": "UK General Data Protection Regulation / Data Protection Act 2018",
+      "statute_citation": "UK GDPR Article 33-34 / DPA 2018",
+      "notification_deadline_hours": 72,
+      "notification_deadline_days": null,
+      "deadline_trigger": "discovery",
+      "authority_name": "Information Commissioner's Office (ICO)",
+      "authority_url": "https://example-ico.org.uk",
+      "authority_email": "breach@example-ico.org.uk",
+      "authority_address": "Wycliffe House, Water Lane, Wilmslow, Cheshire SK9 5AF",
+      "individual_notice_required": true,
+      "authority_notice_required": true,
+      "content_requirements": {
+        "required_elements": [
+          "nature_of_breach",
+          "categories_and_approximate_number_of_data_subjects",
+          "categories_and_approximate_number_of_records",
+          "dpo_contact_details",
+          "likely_consequences_of_breach",
+          "measures_taken_or_proposed"
+        ]
+      },
+      "special_provisions": "Authority notification within 72 hours of becoming aware. Individual notification required without undue delay only when breach is likely to result in high risk to rights and freedoms. Post-Brexit, the ICO is the sole supervisory authority.",
+      "is_active": true
+    },
+    {
+      "code": "US-FL",
+      "name": "Florida",
+      "country": "US",
+      "subdivision": "FL",
+      "statute_name": "Florida Information Protection Act",
+      "statute_citation": "Florida Statute \u00a7 501.171",
+      "notification_deadline_hours": null,
+      "notification_deadline_days": 30,
+      "deadline_trigger": "discovery",
+      "authority_name": "Florida Attorney General",
+      "authority_url": "https://example-fl-ag.gov/privacy",
+      "authority_email": "breach@example-fl-ag.gov",
+      "authority_address": "PL-01, The Capitol, Tallahassee, FL 32399",
+      "individual_notice_required": true,
+      "authority_notice_required": true,
+      "content_requirements": {
+        "required_elements": [
+          "description_of_breach",
+          "types_of_data_compromised",
+          "date_of_breach",
+          "contact_info_for_organization",
+          "remedial_actions_available",
+          "credit_reporting_agency_info"
+        ]
+      },
+      "special_provisions": "Authority notification required when 500 or more individuals are affected. Notification deadline is 30 days from discovery. Must provide free credit monitoring for SSN breaches.",
+      "is_active": true
+    },
+    {
+      "code": "US-IL",
+      "name": "Illinois",
+      "country": "US",
+      "subdivision": "IL",
+      "statute_name": "Illinois Personal Information Protection Act",
+      "statute_citation": "815 ILCS 530/10",
+      "notification_deadline_hours": null,
+      "notification_deadline_days": 45,
+      "deadline_trigger": "discovery",
+      "authority_name": "Illinois Attorney General",
+      "authority_url": "https://example-il-ag.gov/privacy",
+      "authority_email": "breach@example-il-ag.gov",
+      "authority_address": "100 W. Randolph St., Chicago, IL 60601",
+      "individual_notice_required": true,
+      "authority_notice_required": true,
+      "content_requirements": {
+        "required_elements": [
+          "description_of_breach",
+          "types_of_data_compromised",
+          "date_of_breach",
+          "contact_info_for_organization",
+          "remedial_actions_available",
+          "credit_reporting_agency_info"
+        ]
+      },
+      "special_provisions": "Notification must be made in the most expedient time possible, not to exceed 45 days from discovery. AG notification required. Also subject to BIPA (Biometric Information Privacy Act, 740 ILCS 14) for biometric data.",
+      "is_active": true
+    },
+    {
+      "code": "US-MA",
+      "name": "Massachusetts",
+      "country": "US",
+      "subdivision": "MA",
+      "statute_name": "Massachusetts Data Breach Notification Law",
+      "statute_citation": "Mass. Gen. Laws ch. 93H, \u00a7 3",
+      "notification_deadline_hours": null,
+      "notification_deadline_days": null,
+      "deadline_trigger": "discovery",
+      "authority_name": "Massachusetts Attorney General",
+      "authority_url": "https://example-ma-ag.gov/privacy",
+      "authority_email": "breach@example-ma-ag.gov",
+      "authority_address": "One Ashburton Place, Boston, MA 02108",
+      "individual_notice_required": true,
+      "authority_notice_required": true,
+      "content_requirements": {
+        "required_elements": [
+          "description_of_breach",
+          "types_of_data_compromised",
+          "date_of_breach",
+          "contact_info_for_organization",
+          "remedial_actions_available",
+          "contact_info_for_credit_agencies"
+        ],
+        "additional_agencies": [
+          "Director of Consumer Affairs and Business Regulation"
+        ]
+      },
+      "special_provisions": "Notification must be made as soon as practicable after discovery. Must also notify the Director of Consumer Affairs and Business Regulation. No specific day count but 'as soon as practicable' standard applies.",
+      "is_active": true
+    },
+    {
+      "code": "CA-PIPEDA",
+      "name": "Canada (PIPEDA)",
+      "country": "CA",
+      "subdivision": null,
+      "statute_name": "Personal Information Protection and Electronic Documents Act",
+      "statute_citation": "PIPEDA S.C. 2000, c. 5",
+      "notification_deadline_hours": null,
+      "notification_deadline_days": null,
+      "deadline_trigger": "determination",
+      "authority_name": "Privacy Commissioner of Canada",
+      "authority_url": "https://example-priv-gc.ca",
+      "authority_email": "breach@example-priv-gc.ca",
+      "authority_address": "30 Victoria St., Gatineau, QC K1A 1H3",
+      "individual_notice_required": true,
+      "authority_notice_required": true,
+      "content_requirements": {
+        "required_elements": [
+          "description_of_breach",
+          "types_of_data_compromised",
+          "date_or_period_of_breach",
+          "description_of_risk_of_significant_harm",
+          "steps_taken_to_reduce_risk",
+          "contact_info_for_organization",
+          "steps_individuals_can_take_to_reduce_risk"
+        ]
+      },
+      "special_provisions": "Notification required as soon as feasible after determination that a breach of security safeguards has occurred. Individual notification required when breach creates a real risk of significant harm. Must keep records of all breaches for 24 months.",
+      "is_active": true
+    },
+    {
+      "code": "AU-NDB",
+      "name": "Australia (Notifiable Data Breaches)",
+      "country": "AU",
+      "subdivision": null,
+      "statute_name": "Privacy Act 1988 Part IIIC - Notifiable Data Breaches scheme",
+      "statute_citation": "Privacy Act 1988 Part IIIC",
+      "notification_deadline_hours": null,
+      "notification_deadline_days": 30,
+      "deadline_trigger": "discovery",
+      "authority_name": "Office of the Australian Information Commissioner (OAIC)",
+      "authority_url": "https://example-oaic.gov.au",
+      "authority_email": "breach@example-oaic.gov.au",
+      "authority_address": "175 Pitt St., Sydney, NSW 2000",
+      "individual_notice_required": true,
+      "authority_notice_required": true,
+      "content_requirements": {
+        "required_elements": [
+          "description_of_breach",
+          "types_of_data_compromised",
+          "contact_info_for_organization",
+          "steps_individuals_can_take_to_reduce_risk",
+          "recommendations_for_affected_individuals"
+        ]
+      },
+      "special_provisions": "Assessment must be completed within 30 days of becoming aware of a suspected breach. Notification required when breach is likely to result in serious harm to any individual. Covers entities with annual turnover of more than AUD 3 million and Australian Government agencies.",
+      "is_active": true
+    }
+  ],
+  "rules": [
+    {
+      "jurisdiction_code": "US-CA",
+      "name": "California Individual Notification",
+      "description": "Notify affected California residents when specified personal information is compromised.",
+      "rule_type": "notification",
+      "priority": 10,
+      "conditions": {
+        "data_types": ["pii_ssn", "pii_drivers_license", "financial_cc", "financial_bank", "phi", "biometric", "credentials"],
+        "min_individuals": 1,
+        "encryption_status": "unencrypted"
+      },
+      "actions": {
+        "require_authority_notification": false,
+        "require_individual_notification": true,
+        "required_content": ["description_of_breach", "types_of_data", "remedial_actions", "contact_info", "credit_agency_info"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-CA",
+      "name": "California AG Notification (500+ residents)",
+      "description": "Notify the California Attorney General when 500 or more California residents are affected.",
+      "rule_type": "reporting",
+      "priority": 20,
+      "conditions": {
+        "data_types": ["pii_ssn", "pii_drivers_license", "financial_cc", "financial_bank", "phi", "biometric", "credentials"],
+        "min_individuals": 500,
+        "encryption_status": "unencrypted"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": true,
+        "required_content": ["description_of_breach", "types_of_data", "remedial_actions", "contact_info"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-NY",
+      "name": "New York Breach Notification",
+      "description": "Notify affected New York residents and state authorities when personal information is compromised.",
+      "rule_type": "notification",
+      "priority": 10,
+      "conditions": {
+        "data_types": ["pii_ssn", "pii_drivers_license", "financial_cc", "financial_bank"],
+        "min_individuals": 1,
+        "encryption_status": "unencrypted"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": true,
+        "notify_additional_agencies": ["NY Division of Consumer Protection", "NY State Police"],
+        "required_content": ["description_of_breach", "types_of_data", "remedial_actions", "contact_info", "toll_free_agency_numbers"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-TX",
+      "name": "Texas Individual Notification",
+      "description": "Notify affected Texas residents when specified personal information is compromised.",
+      "rule_type": "notification",
+      "priority": 10,
+      "conditions": {
+        "data_types": ["pii_ssn", "pii_drivers_license", "financial_cc", "financial_bank"],
+        "min_individuals": 1,
+        "encryption_status": "unencrypted"
+      },
+      "actions": {
+        "require_authority_notification": false,
+        "require_individual_notification": true,
+        "required_content": ["description_of_breach", "types_of_data", "date_of_breach", "remedial_actions", "contact_info"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-TX",
+      "name": "Texas AG Notification (250+ residents)",
+      "description": "Notify the Texas Attorney General when 250 or more Texas residents are affected.",
+      "rule_type": "reporting",
+      "priority": 20,
+      "conditions": {
+        "data_types": ["pii_ssn", "pii_drivers_license", "financial_cc", "financial_bank"],
+        "min_individuals": 250,
+        "encryption_status": "unencrypted"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": true,
+        "required_content": ["description_of_breach", "types_of_data", "date_of_breach", "remedial_actions", "contact_info"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "name": "GDPR Authority Notification (72 hours)",
+      "description": "Notify the lead supervisory authority within 72 hours of becoming aware of a personal data breach.",
+      "rule_type": "notification",
+      "priority": 10,
+      "conditions": {
+        "data_types": ["pii_name", "pii_ssn", "pii_email", "pii_dob", "pii_address", "pii_phone", "pii_drivers_license", "pii_passport", "phi", "financial_cc", "financial_bank", "credentials", "biometric"],
+        "min_individuals": 1,
+        "risk_level": "any"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": false,
+        "required_content": ["nature_of_breach", "categories_of_data_subjects", "approximate_number_of_records", "dpo_contact", "likely_consequences", "measures_taken"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "name": "GDPR Individual Notification (high risk)",
+      "description": "Notify affected individuals without undue delay when a breach is likely to result in high risk to their rights and freedoms.",
+      "rule_type": "notification",
+      "priority": 20,
+      "conditions": {
+        "data_types": ["pii_name", "pii_ssn", "pii_email", "pii_dob", "pii_address", "pii_phone", "pii_drivers_license", "pii_passport", "phi", "financial_cc", "financial_bank", "credentials", "biometric"],
+        "min_individuals": 1,
+        "risk_level": "high"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": true,
+        "required_content": ["nature_of_breach", "dpo_contact", "likely_consequences", "measures_taken"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "UK",
+      "name": "UK ICO Notification (72 hours)",
+      "description": "Notify the ICO within 72 hours of becoming aware of a personal data breach.",
+      "rule_type": "notification",
+      "priority": 10,
+      "conditions": {
+        "data_types": ["pii_name", "pii_ssn", "pii_email", "pii_dob", "pii_address", "pii_phone", "pii_drivers_license", "pii_passport", "phi", "financial_cc", "financial_bank", "credentials", "biometric"],
+        "min_individuals": 1,
+        "risk_level": "any"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": false,
+        "required_content": ["nature_of_breach", "categories_of_data_subjects", "approximate_number_of_records", "dpo_contact", "likely_consequences", "measures_taken"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "UK",
+      "name": "UK Individual Notification (high risk)",
+      "description": "Notify affected individuals without undue delay when a breach is likely to result in high risk to their rights and freedoms.",
+      "rule_type": "notification",
+      "priority": 20,
+      "conditions": {
+        "data_types": ["pii_name", "pii_ssn", "pii_email", "pii_dob", "pii_address", "pii_phone", "pii_drivers_license", "pii_passport", "phi", "financial_cc", "financial_bank", "credentials", "biometric"],
+        "min_individuals": 1,
+        "risk_level": "high"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": true,
+        "required_content": ["nature_of_breach", "dpo_contact", "likely_consequences", "measures_taken"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-FL",
+      "name": "Florida Individual Notification",
+      "description": "Notify affected Florida residents when specified personal information is compromised.",
+      "rule_type": "notification",
+      "priority": 10,
+      "conditions": {
+        "data_types": ["pii_ssn", "pii_drivers_license", "financial_cc", "financial_bank"],
+        "min_individuals": 1,
+        "encryption_status": "unencrypted"
+      },
+      "actions": {
+        "require_authority_notification": false,
+        "require_individual_notification": true,
+        "required_content": ["description_of_breach", "types_of_data", "date_of_breach", "remedial_actions", "contact_info", "credit_agency_info"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-FL",
+      "name": "Florida AG Notification (500+ individuals)",
+      "description": "Notify the Florida Attorney General when 500 or more individuals are affected.",
+      "rule_type": "reporting",
+      "priority": 20,
+      "conditions": {
+        "data_types": ["pii_ssn", "pii_drivers_license", "financial_cc", "financial_bank"],
+        "min_individuals": 500,
+        "encryption_status": "unencrypted"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": true,
+        "required_content": ["description_of_breach", "types_of_data", "date_of_breach", "remedial_actions", "contact_info"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-IL",
+      "name": "Illinois Individual Notification",
+      "description": "Notify affected Illinois residents when specified personal information is compromised.",
+      "rule_type": "notification",
+      "priority": 10,
+      "conditions": {
+        "data_types": ["pii_ssn", "pii_drivers_license", "financial_cc", "financial_bank", "phi", "biometric"],
+        "min_individuals": 1,
+        "encryption_status": "unencrypted"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": true,
+        "required_content": ["description_of_breach", "types_of_data", "date_of_breach", "remedial_actions", "contact_info", "credit_agency_info"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-IL",
+      "name": "Illinois BIPA Biometric Notification",
+      "description": "Additional notification requirements for biometric data breaches under the Biometric Information Privacy Act.",
+      "rule_type": "notification",
+      "priority": 20,
+      "conditions": {
+        "data_types": ["biometric"],
+        "min_individuals": 1,
+        "encryption_status": "unencrypted"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": true,
+        "required_content": ["description_of_breach", "types_of_data", "date_of_breach", "remedial_actions", "contact_info"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-MA",
+      "name": "Massachusetts Breach Notification",
+      "description": "Notify affected Massachusetts residents and state authorities when personal information is compromised.",
+      "rule_type": "notification",
+      "priority": 10,
+      "conditions": {
+        "data_types": ["pii_ssn", "pii_drivers_license", "financial_cc", "financial_bank"],
+        "min_individuals": 1,
+        "encryption_status": "unencrypted"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": true,
+        "notify_additional_agencies": ["Director of Consumer Affairs and Business Regulation"],
+        "required_content": ["description_of_breach", "types_of_data", "date_of_breach", "remedial_actions", "contact_info", "credit_agency_info"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "name": "PIPEDA Breach Notification (real risk of significant harm)",
+      "description": "Notify the Privacy Commissioner of Canada and affected individuals when a breach creates a real risk of significant harm.",
+      "rule_type": "notification",
+      "priority": 10,
+      "conditions": {
+        "data_types": ["pii_name", "pii_ssn", "pii_email", "pii_dob", "pii_address", "pii_phone", "pii_drivers_license", "pii_passport", "phi", "financial_cc", "financial_bank", "credentials", "biometric"],
+        "min_individuals": 1,
+        "risk_level": "significant_harm"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": true,
+        "required_content": ["description_of_breach", "types_of_data", "date_or_period_of_breach", "risk_of_significant_harm", "steps_taken_to_reduce_risk", "contact_info", "steps_individuals_can_take"]
+      },
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "name": "Australia NDB Notification (serious harm)",
+      "description": "Notify the OAIC and affected individuals when a breach is likely to result in serious harm.",
+      "rule_type": "notification",
+      "priority": 10,
+      "conditions": {
+        "data_types": ["pii_name", "pii_ssn", "pii_email", "pii_dob", "pii_address", "pii_phone", "pii_drivers_license", "pii_passport", "phi", "financial_cc", "financial_bank", "credentials", "biometric"],
+        "min_individuals": 1,
+        "risk_level": "serious_harm"
+      },
+      "actions": {
+        "require_authority_notification": true,
+        "require_individual_notification": true,
+        "required_content": ["description_of_breach", "types_of_data", "contact_info", "steps_individuals_can_take", "recommendations_for_affected_individuals"]
+      },
+      "is_active": true
+    }
+  ],
+  "exemptions": [
+    {
+      "jurisdiction_code": "US-CA",
+      "name": "California Encryption Safe Harbor",
+      "exemption_type": "encryption_safe_harbor",
+      "conditions": {
+        "requires_encryption": true,
+        "requires_key_not_compromised": true
+      },
+      "effect": "full_exemption",
+      "description": "Notification is not required if the breached data was encrypted and the encryption key was not compromised.",
+      "statute_reference": "Cal. Civ. Code \u00a7 1798.82(a)",
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-CA",
+      "name": "California Good-Faith Acquisition",
+      "exemption_type": "good_faith_acquisition",
+      "conditions": {
+        "requires_good_faith": true,
+        "requires_employee_or_agent": true
+      },
+      "effect": "full_exemption",
+      "description": "Notification is not required when personal information is acquired in good faith by an employee or agent of the organization for a legitimate business purpose, provided the data is not further used or disclosed in an unauthorized manner.",
+      "statute_reference": "Cal. Civ. Code \u00a7 1798.82(a)",
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-NY",
+      "name": "New York Encryption Safe Harbor",
+      "exemption_type": "encryption_safe_harbor",
+      "conditions": {
+        "requires_encryption": true,
+        "requires_key_not_compromised": true
+      },
+      "effect": "full_exemption",
+      "description": "Notification is not required if the breached data was encrypted and the encryption key was not compromised.",
+      "statute_reference": "N.Y. Gen. Bus. Law \u00a7 899-aa(1)(b)",
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-TX",
+      "name": "Texas Encryption Safe Harbor",
+      "exemption_type": "encryption_safe_harbor",
+      "conditions": {
+        "requires_encryption": true,
+        "requires_key_not_compromised": true
+      },
+      "effect": "full_exemption",
+      "description": "Notification is not required if the breached data was encrypted and the encryption key was not compromised.",
+      "statute_reference": "Tex. Bus. & Com. Code \u00a7 521.053(a)",
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "name": "GDPR Risk-of-Harm Exemption (Individual Notice)",
+      "exemption_type": "risk_of_harm",
+      "conditions": {
+        "requires_risk_assessment": true,
+        "assessment_standard": "unlikely_to_result_in_risk"
+      },
+      "effect": "authority_only",
+      "description": "Individual notification is not required if the breach is unlikely to result in a risk to the rights and freedoms of natural persons. Authority notification is still required unless the breach is unlikely to result in any risk.",
+      "statute_reference": "GDPR Article 33(1), Article 34(1)",
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "UK",
+      "name": "UK Risk-of-Harm Exemption (Individual Notice)",
+      "exemption_type": "risk_of_harm",
+      "conditions": {
+        "requires_risk_assessment": true,
+        "assessment_standard": "unlikely_to_result_in_risk"
+      },
+      "effect": "authority_only",
+      "description": "Individual notification is not required if the breach is unlikely to result in a risk to the rights and freedoms of natural persons. ICO notification is still required unless the breach is unlikely to result in any risk.",
+      "statute_reference": "UK GDPR Article 33(1), Article 34(1)",
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-FL",
+      "name": "Florida Encryption Safe Harbor",
+      "exemption_type": "encryption_safe_harbor",
+      "conditions": {
+        "requires_encryption": true,
+        "requires_key_not_compromised": true
+      },
+      "effect": "full_exemption",
+      "description": "Notification is not required if the breached data was encrypted and the encryption key was not compromised.",
+      "statute_reference": "Florida Statute \u00a7 501.171(1)(a)",
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-IL",
+      "name": "Illinois Encryption Safe Harbor",
+      "exemption_type": "encryption_safe_harbor",
+      "conditions": {
+        "requires_encryption": true,
+        "requires_key_not_compromised": true
+      },
+      "effect": "full_exemption",
+      "description": "Notification is not required if the breached data was encrypted and the encryption key was not compromised.",
+      "statute_reference": "815 ILCS 530/10",
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "US-MA",
+      "name": "Massachusetts Encryption Safe Harbor",
+      "exemption_type": "encryption_safe_harbor",
+      "conditions": {
+        "requires_encryption": true,
+        "requires_key_not_compromised": true
+      },
+      "effect": "full_exemption",
+      "description": "Notification is not required if the breached data was encrypted and the encryption key was not compromised.",
+      "statute_reference": "Mass. Gen. Laws ch. 93H, \u00a7 3",
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "name": "PIPEDA No Real Risk of Significant Harm",
+      "exemption_type": "risk_of_harm",
+      "conditions": {
+        "requires_risk_assessment": true,
+        "assessment_standard": "no_real_risk_of_significant_harm"
+      },
+      "effect": "full_exemption",
+      "description": "Individual notification is not required if the breach does not create a real risk of significant harm to affected individuals. Authority notification is still required for record-keeping purposes.",
+      "statute_reference": "PIPEDA Division 1.1, s. 10.1",
+      "is_active": true
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "name": "Australia Remedial Action Exemption",
+      "exemption_type": "remedial_action",
+      "conditions": {
+        "requires_remedial_action": true,
+        "assessment_standard": "serious_harm_prevented"
+      },
+      "effect": "full_exemption",
+      "description": "Notification is not required if the organization takes remedial action before serious harm is likely to occur, such that a reasonable person would conclude the breach is not likely to result in serious harm.",
+      "statute_reference": "Privacy Act 1988 s. 26WF",
+      "is_active": true
+    }
+  ],
+  "data_type_thresholds": [
+    {
+      "jurisdiction_code": "US-CA",
+      "data_type_code": "pii_ssn",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "SSN triggers notification for any number of affected individuals."
+    },
+    {
+      "jurisdiction_code": "US-CA",
+      "data_type_code": "pii_drivers_license",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Driver's license number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-CA",
+      "data_type_code": "financial_cc",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Credit card number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-CA",
+      "data_type_code": "financial_bank",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Bank account number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-CA",
+      "data_type_code": "phi",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Medical/health information triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-CA",
+      "data_type_code": "biometric",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Biometric data triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-CA",
+      "data_type_code": "credentials",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Login credentials trigger notification when combined with username/email."
+    },
+    {
+      "jurisdiction_code": "US-NY",
+      "data_type_code": "pii_ssn",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "SSN triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-NY",
+      "data_type_code": "pii_drivers_license",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Driver's license number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-NY",
+      "data_type_code": "financial_cc",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Credit card number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-NY",
+      "data_type_code": "financial_bank",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Bank account number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-TX",
+      "data_type_code": "pii_ssn",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "SSN triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-TX",
+      "data_type_code": "pii_drivers_license",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Driver's license number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-TX",
+      "data_type_code": "financial_cc",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Credit card number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-TX",
+      "data_type_code": "financial_bank",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Bank account number triggers notification."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "pii_name",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "All personal data triggers notification under GDPR."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "pii_ssn",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "National identification number triggers notification."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "pii_email",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Email address triggers notification."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "pii_dob",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Date of birth triggers notification."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "pii_address",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Physical address triggers notification."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "pii_phone",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Phone number triggers notification."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "pii_drivers_license",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Driver's license triggers notification."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "pii_passport",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Passport number triggers notification."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "phi",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Health data is a special category under GDPR Article 9."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "financial_cc",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Financial data triggers notification."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "financial_bank",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Financial data triggers notification."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "credentials",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Credentials trigger notification."
+    },
+    {
+      "jurisdiction_code": "EU-GDPR",
+      "data_type_code": "biometric",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Biometric data is a special category under GDPR Article 9."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "pii_name",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "All personal data triggers notification under UK GDPR."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "pii_ssn",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "National identification number triggers notification."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "pii_email",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Email address triggers notification."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "pii_dob",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Date of birth triggers notification."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "pii_address",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Physical address triggers notification."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "pii_phone",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Phone number triggers notification."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "pii_drivers_license",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Driver's license triggers notification."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "pii_passport",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Passport number triggers notification."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "phi",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Health data is a special category under UK GDPR."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "financial_cc",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Financial data triggers notification."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "financial_bank",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Financial data triggers notification."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "credentials",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Credentials trigger notification."
+    },
+    {
+      "jurisdiction_code": "UK",
+      "data_type_code": "biometric",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Biometric data is a special category under UK GDPR."
+    },
+    {
+      "jurisdiction_code": "US-FL",
+      "data_type_code": "pii_ssn",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "SSN triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-FL",
+      "data_type_code": "pii_drivers_license",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Driver's license number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-FL",
+      "data_type_code": "financial_cc",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Credit card number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-FL",
+      "data_type_code": "financial_bank",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Bank account number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-IL",
+      "data_type_code": "pii_ssn",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "SSN triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-IL",
+      "data_type_code": "pii_drivers_license",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Driver's license number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-IL",
+      "data_type_code": "financial_cc",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Credit card number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-IL",
+      "data_type_code": "financial_bank",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Bank account number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-IL",
+      "data_type_code": "phi",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Medical/health information triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-IL",
+      "data_type_code": "biometric",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Biometric data triggers notification. Also subject to BIPA (740 ILCS 14)."
+    },
+    {
+      "jurisdiction_code": "US-MA",
+      "data_type_code": "pii_ssn",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "SSN triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-MA",
+      "data_type_code": "pii_drivers_license",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Driver's license number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-MA",
+      "data_type_code": "financial_cc",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Credit card number triggers notification."
+    },
+    {
+      "jurisdiction_code": "US-MA",
+      "data_type_code": "financial_bank",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Bank account number triggers notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "pii_name",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "All personal information triggers notification under PIPEDA."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "pii_ssn",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Social insurance number triggers notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "pii_email",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Email address triggers notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "pii_dob",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Date of birth triggers notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "pii_address",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Physical address triggers notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "pii_phone",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Phone number triggers notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "pii_drivers_license",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Driver's license triggers notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "pii_passport",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Passport number triggers notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "phi",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Health information triggers notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "financial_cc",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Financial data triggers notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "financial_bank",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Financial data triggers notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "credentials",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Credentials trigger notification."
+    },
+    {
+      "jurisdiction_code": "CA-PIPEDA",
+      "data_type_code": "biometric",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Biometric data triggers notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "pii_name",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "All personal information triggers notification under the NDB scheme."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "pii_ssn",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Tax file number triggers notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "pii_email",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Email address triggers notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "pii_dob",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Date of birth triggers notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "pii_address",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Physical address triggers notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "pii_phone",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Phone number triggers notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "pii_drivers_license",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Driver's license triggers notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "pii_passport",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Passport number triggers notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "phi",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Health information triggers notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "financial_cc",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Financial data triggers notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "financial_bank",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Financial data triggers notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "credentials",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Credentials trigger notification."
+    },
+    {
+      "jurisdiction_code": "AU-NDB",
+      "data_type_code": "biometric",
+      "triggers_notification": true,
+      "threshold_count": null,
+      "notes": "Biometric data triggers notification."
+    }
+  ]
+}

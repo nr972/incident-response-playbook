@@ -1,0 +1,29 @@
+[
+  {
+    "contract_name": "MSA - Acme Cloud Services",
+    "counterparty": "Acme Cloud Services Inc.",
+    "notification_deadline_hours": 48,
+    "notification_method": "email",
+    "contact_info": "security@example-acme.com",
+    "special_requirements": "Written notice required within 48 hours. Must include scope of breach, data types affected, and remediation timeline.",
+    "is_active": true
+  },
+  {
+    "contract_name": "DPA - GlobalBank Financial",
+    "counterparty": "GlobalBank Financial Corp.",
+    "notification_deadline_hours": 24,
+    "notification_method": "portal",
+    "contact_info": "https://example-globalbank.com/vendor-security-portal",
+    "special_requirements": "Immediate notification via vendor security portal. Must include incident reference number. Follow-up written report within 5 business days.",
+    "is_active": true
+  },
+  {
+    "contract_name": "SLA - HealthFirst Insurance",
+    "counterparty": "HealthFirst Insurance Group",
+    "notification_deadline_hours": 72,
+    "notification_method": "written",
+    "contact_info": "Chief Privacy Officer, 100 Healthcare Blvd, Example City, EX 00000",
+    "special_requirements": "Written notice to CPO. If PHI is involved, must follow HIPAA Breach Notification Rule procedures in addition to contractual requirements.",
+    "is_active": true
+  }
+]

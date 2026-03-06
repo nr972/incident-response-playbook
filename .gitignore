@@ -29,3 +29,9 @@ Thumbs.db
 
 # Data (real contract data should never be committed)
 data/real/
+
+# SQLite database
+data/*.db
+
+# Generated documents
+*.generated.docx
